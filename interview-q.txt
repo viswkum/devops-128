@@ -1,0 +1,44 @@
+**AWS_INTERVIEW_QUESTIONS
+
+1- ALB vs NLB vs GLB.
+2- Elastic Beanstalk.
+3- How you decide which ec2 instance needs to be used for particular application.
+4- How would you troubleshoot an ec2 instance whose cpu utilization suddenly spikeed to 100%.
+5- IAM users vs IAM roles.
+6- AWS direct connect.
+7- AWS site to site VPN.
+8- How you manage AWS S3 service in your organisation.
+9- How you perform cost optimization on AWS services.
+10- Have you ever used AWS lambda and WHY.
+11- How would you deploy an application onto AWS EKS from scratch.
+12- VPC endpoints and its types.
+13- VPC peering .
+14- Sage maker.
+15- How will you share AMI from account A to account B.
+16- Cross region resource policy.
+17- Transit gateway.
+18- How would you migrate on premise database to AWS database.
+19- Explain how you managed AWS Infrastructure using CFT.
+20- AWS Secret manager.
+
+** TERRAFORM_INTERVIEW_QUESTIONS
+
+1- What AWS services you created using Terraform from scratch, explain.
+2- How you manage Remote state backend.
+3- How you managed AWS infrastructure created outside of Terraform.
+
+** KUBERNETES_INTERVIEW_QUESTIONS
+
+1- How would you troubleshoot a pod in pending state.
+2- Kubeproxy.
+3- How you manage Load balancing in Kubernetes.
+4- Have you ever performed Rolling update of Kubernetes cluster, if yes HOW.
+5- HPA,VPA & Cluster auto scaler.
+6- Pod scheduling ( Labels & selectors, Taints & tolerations ,Node affinity).
+7- Request & Limits.
+8- Metric server and monitoring.
+9- Prometheus and grafana monitoring.
+10- How would you troubleshoot a pod which is not able to access any specific URL.
+11- Core DNS in kubernetes.
+12- Ingress controller.
+13- Secrets.
